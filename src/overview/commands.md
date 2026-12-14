@@ -39,6 +39,7 @@
 | [`/@` ](/commands/scores#ux)         | `/@` 或 `/@用户`                                                    | 相当于 `/ux [@用户]`                                                                 |
 | [`/rbp`](/commands/scores#rbp)       | `/rbp [UID/用户名/@用户]`                                           | 获取随机BP                                                                           |
 | [`/wx`](/commands/scores#wx)         | `/wx <start/stop> [参数]`                                           | 添加指定玩家的指定谱面成绩监视                                                       |
+| [`/del`](/commands/scores#del)         | `/del <成绩ID>`                                           | 删除指定成绩的缓存记录与回放                                                       |
 
 详见[成绩查询与分析](/commands/scores)。
 
@@ -49,7 +50,7 @@
 | [`/m`    ](/commands/beatmaps#m)     | `/m [谱面目标] [Mod]`   | 获取谱面信息                         |
 | [`/bma`  ](/commands/beatmaps#bma)   | `/bma [谱面目标] [Mod]` | 获取谱面分析                         |
 | [`/ap`   ](/commands/beatmaps#ap)    | `/ap [谱面目标]`        | 获取谱面音频预览                     |
-| [`/mv`  ](/commands/beatmaps#mv)   | `/mv <谱面目标> [Mod]` | 生成约 30 秒的 autoplay 谱面游玩预览 |
+| [`/mv`  ](/commands/beatmaps#mv)   | `/mv [谱面目标] [Mod] [[开始]-[结束]]` | 生成自动选段、指定片段或完整 autoplay 视频 |
 | [`/mbg`  ](/commands/beatmaps#mbg)   | `/mbg [谱面目标]`       | 获取谱面背景预览                     |
 | [`/ms`   ](/commands/beatmaps#ms)    | `/ms [谱面集目标]`      | 获取谱面集信息                       |
 | [`/dl`   ](/commands/beatmaps#dl)    | `/dl [谱面集目标]`      | 获取谱面集镜像下载入口；可使用 `mp`  |
