@@ -362,3 +362,12 @@
 /del 123456789
 /del loc123456789
 ```
+
+## `/etx`：查询ETX {#etx}
+
+```text
+/etx
+/etx @someone
+```
+
+查询指定玩家的 Elitebotix Duel Rating (见[Elitebotix](https://github.com/Eliteronix/Elitebotix))

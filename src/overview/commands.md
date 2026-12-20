@@ -40,6 +40,7 @@
 | [`/rbp`](/commands/scores#rbp)       | `/rbp [UID/用户名/@用户]`                                           | 获取随机BP                                                                           |
 | [`/wx`](/commands/scores#wx)         | `/wx <start/stop> [参数]`                                           | 添加指定玩家的指定谱面成绩监视                                                       |
 | [`/del`](/commands/scores#del)         | `/del <成绩ID>`                                           | 删除指定成绩的缓存记录与回放                                                       |
+| [`/etx`](/commands/scores#etx)         | `/etx [UID/用户名/@用户]`                                           | 查询玩家ETX                                                       |
 
 详见[成绩查询与分析](/commands/scores)。
 
