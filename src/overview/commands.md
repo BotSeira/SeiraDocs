@@ -40,8 +40,9 @@
 | [`/wx`](/commands/scores#wx)         | `/wx <start/stop> [参数]`                                           | 添加指定玩家的指定谱面成绩监视                                                       |
 | [`/del`](/commands/scores#del)       | `/del <成绩ID>`                                                     | 删除指定成绩的缓存记录与回放                                                         |
 | [`/etx`](/commands/scores#etx)       | `/etx [UID/用户名/@用户]`                                           | 查询玩家ETX                                                                          |
-| [`/rework`](/commands/scores#rework) | `/rework [UID/用户名/@用户]`                                        | 计算玩家在最新的PP版本下的BP                                                         |
-| [`/res`](/commands/scores#res)       | `/res [成绩ID/快捷查询]`                                            | 获取指定成绩Rework数据                                                               |
+| [`/ppcalc`](/commands/scores#ppcalc) | `/ppcalc` | 查询可用的 PP 计算器 |
+| [`/rework`](/commands/scores#rework) | `/rework [UID/用户名/@用户] [版本]`                                        | 重算或对比玩家的 BP                                                         |
+| [`/res`](/commands/scores#res)       | `/res [成绩ID/快捷查询] [用户] [+Mod] [版本]`                                            | 获取指定成绩Rework数据                                                               |
 
 详见[成绩查询与分析](/commands/scores)。
 

@@ -116,23 +116,37 @@
 > [!NOTE] 成绩什么时候会被记录？
 > 当用户主动进行查询、或者上传回放时，成绩会被自动记录。
 
+## `/ppcalc`：可用的 PP 计算器 {#ppcalc}
+
+`/ppcalc` 按 `#id | name | description | date | commit` 列出所有可用版本，包含完整提交 SHA。
+
+`/rework` 和 `/res` 都可以在最后用空格分隔一个版本参数。省略时使用 ID 最大的计算器。
+
+- `#2` 选择 ID 为 2 的计算器。
+- `$56a249de` 按提交 SHA 前缀选择，忽略大小写。匹配多个版本时请补全前缀或改用 ID。
+- `#1...$a81848` 用左侧版本作为 Current，右侧版本作为 Reworked。两边都可以用 ID 或 SHA 前缀，左侧 ID 必须小于右侧 ID。
+
 ## `/rework`：Rework的最好成绩 {#rework}
 
 ```text
+/rework [UID/用户名/@用户] [版本]
 /rework
-/rework @peppy
+/rework @peppy #2
+/rework #1...#2
 ```
 
-此指令用于获取目标用户的BP在最新Rework版本下的PP。
+重算目标用户的 BP 和总 PP。未指定对比基准时，与线上 PP 对比。
 
 ## `/res`：Rework的单个成绩 {#res}
 
 ```text
+/res [成绩ID/快捷查询] [用户] [+Mod] [版本]
 /res
-/res bp
+/res bp $56a249de
+/res bp +HD #1...$a81848
 ```
 
-此指令用于指定成绩在最新Rework版本下的数据。
+对比指定成绩的星数、PP 及各项属性。未指定对比基准时，使用内置算法作为 Current。
 
 > [!WARNING] 仅供参考
 > 最新版本的PP算法往往缺少平衡性等方面的打磨，且可能会经常做出较大变动。
