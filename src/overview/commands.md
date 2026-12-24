@@ -22,7 +22,6 @@
 |--------------------------------------|---------------------------------------------------------------------|--------------------------------------------------------------------------------------|
 | [`/bp`](/commands/scores#bp)         | `/bp [n/a-b] [UID/用户名/@用户] [过滤条件...]`                      | 无参数查最佳成绩详情；支持数量或 `a-b` 范围汇总                                      |
 | [`/debp`](/commands/scores#debp)     | `/debp [n/a-b] [UID/用户名/@用户]`                                  | 获取最多200条所有成绩，包括非Ranked成绩                                              |
-| [`/rework`](/commands/scores#rework)     | `/rework [UID/用户名/@用户]`                                  | 计算玩家在最新的PP版本下的BP                                              |
 | [`/rs`](/commands/scores#rs)         | `/rs [n/a-b] [UID/用户名/@用户] [过滤条件...]`                      | 无参数查最近一条；支持数量或范围汇总，包含失败                                       |
 | [`/rp`](/commands/scores#rp)         | `/rp [n/a-b] [UID/用户名/@用户]`                                    | 无参数查最近一条通过；支持数量或范围汇总最近通过成绩                                 |
 | [`/tb`](/commands/scores#tb)         | `/tb [#N] [UID/用户名/@用户]`                                       | 获取近 N 天达成的 BP 及其完整 BP 编号                                                |
@@ -39,25 +38,27 @@
 | [`/@` ](/commands/scores#ux)         | `/@` 或 `/@用户`                                                    | 相当于 `/ux [@用户]`                                                                 |
 | [`/rbp`](/commands/scores#rbp)       | `/rbp [UID/用户名/@用户]`                                           | 获取随机BP                                                                           |
 | [`/wx`](/commands/scores#wx)         | `/wx <start/stop> [参数]`                                           | 添加指定玩家的指定谱面成绩监视                                                       |
-| [`/del`](/commands/scores#del)         | `/del <成绩ID>`                                           | 删除指定成绩的缓存记录与回放                                                       |
-| [`/etx`](/commands/scores#etx)         | `/etx [UID/用户名/@用户]`                                           | 查询玩家ETX                                                       |
+| [`/del`](/commands/scores#del)       | `/del <成绩ID>`                                                     | 删除指定成绩的缓存记录与回放                                                         |
+| [`/etx`](/commands/scores#etx)       | `/etx [UID/用户名/@用户]`                                           | 查询玩家ETX                                                                          |
+| [`/rework`](/commands/scores#rework) | `/rework [UID/用户名/@用户]`                                        | 计算玩家在最新的PP版本下的BP                                                         |
+| [`/res`](/commands/scores#res)       | `/res [成绩ID/快捷查询]`                                            | 获取指定成绩Rework数据                                                               |
 
 详见[成绩查询与分析](/commands/scores)。
 
 ## 谱面与谱面集
 
-| 指令                                 | 用法                    | 作用                                 |
-|--------------------------------------|-------------------------|--------------------------------------|
-| [`/m`    ](/commands/beatmaps#m)     | `/m [谱面目标] [Mod]`   | 获取谱面信息                         |
-| [`/bma`  ](/commands/beatmaps#bma)   | `/bma [谱面目标] [Mod]` | 获取谱面分析                         |
-| [`/ap`   ](/commands/beatmaps#ap)    | `/ap [谱面目标]`        | 获取谱面音频预览                     |
-| [`/mv`  ](/commands/beatmaps#mv)   | `/mv [谱面目标] [Mod] [[开始]-[结束]]` | 生成自动选段、指定片段或完整 autoplay 视频 |
-| [`/mbg`  ](/commands/beatmaps#mbg)   | `/mbg [谱面目标]`       | 获取谱面背景预览                     |
-| [`/ms`   ](/commands/beatmaps#ms)    | `/ms [谱面集目标]`      | 获取谱面集信息                       |
-| [`/dl`   ](/commands/beatmaps#dl)    | `/dl [谱面集目标]`      | 获取谱面集镜像下载入口；可使用 `mp`  |
-| [`/sms`  ](/commands/beatmaps#sms)   | `/sms [#页数] <关键字>` | 搜索谱面集                           |
-| [`/daily`](/commands/beatmaps#daily) | `/daily`                | 获取 osu! 每日挑战信息               |
-| [`/luck` ](/commands/beatmaps#luck)  | `/luck`                 | 获取当天固定的“今日人品”和推荐谱面集 |
+| 指令                                 | 用法                                   | 作用                                       |
+|--------------------------------------|----------------------------------------|--------------------------------------------|
+| [`/m`    ](/commands/beatmaps#m)     | `/m [谱面目标] [Mod]`                  | 获取谱面信息                               |
+| [`/bma`  ](/commands/beatmaps#bma)   | `/bma [谱面目标] [Mod]`                | 获取谱面分析                               |
+| [`/ap`   ](/commands/beatmaps#ap)    | `/ap [谱面目标]`                       | 获取谱面音频预览                           |
+| [`/mv`  ](/commands/beatmaps#mv)     | `/mv [谱面目标] [Mod] [[开始]-[结束]]` | 生成自动选段、指定片段或完整 autoplay 视频 |
+| [`/mbg`  ](/commands/beatmaps#mbg)   | `/mbg [谱面目标]`                      | 获取谱面背景预览                           |
+| [`/ms`   ](/commands/beatmaps#ms)    | `/ms [谱面集目标]`                     | 获取谱面集信息                             |
+| [`/dl`   ](/commands/beatmaps#dl)    | `/dl [谱面集目标]`                     | 获取谱面集镜像下载入口；可使用 `mp`        |
+| [`/sms`  ](/commands/beatmaps#sms)   | `/sms [#页数] <关键字>`                | 搜索谱面集                                 |
+| [`/daily`](/commands/beatmaps#daily) | `/daily`                               | 获取 osu! 每日挑战信息                     |
+| [`/luck` ](/commands/beatmaps#luck)  | `/luck`                                | 获取当天固定的“今日人品”和推荐谱面集       |
 
 详见[谱面与谱面集](/commands/beatmaps)。
 
@@ -94,15 +95,14 @@
 
 详见[交互与娱乐](/commands/fun)。
 
-
 ## 状态与帮助
 
-| 指令                                    | 用法                        | 作用                                       |
-|-----------------------------------------|-----------------------------|--------------------------------------------|
-| [`/stat`   ](/commands/general#stat)    | `/stat`                     | 显示 Seira、oStella、osu! 状态及运行统计   |
-| [`/inspect`](/commands/general#inspect) | `/inspect`                  | 显示当前用户、群组和消息 ID                |
-| [`/help`   ](/commands/general#help)    | `/help`                     | 显示机器人内置简要帮助                     |
-| [`/usages` ](/commands/general#usages)  | `/usages`                   | 显示机器人内置简要指令用法示例             |
-| [`/faq`    ](/commands/general#faq)     | `/faq`                      | 显示常见问题                               |
+| 指令                                    | 用法       | 作用                                     |
+|-----------------------------------------|------------|------------------------------------------|
+| [`/stat`   ](/commands/general#stat)    | `/stat`    | 显示 Seira、oStella、osu! 状态及运行统计 |
+| [`/inspect`](/commands/general#inspect) | `/inspect` | 显示当前用户、群组和消息 ID              |
+| [`/help`   ](/commands/general#help)    | `/help`    | 显示机器人内置简要帮助                   |
+| [`/usages` ](/commands/general#usages)  | `/usages`  | 显示机器人内置简要指令用法示例           |
+| [`/faq`    ](/commands/general#faq)     | `/faq`     | 显示常见问题                             |
 
 详见[状态与帮助](/commands/general)。
